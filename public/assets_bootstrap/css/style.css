@@ -1,0 +1,142 @@
+body
+{
+    background-color: #21418C;
+}
+
+.nav-item a span, .sub-menu-nav ul li
+{
+    font-weight: 700;
+}
+
+.nav-item:hover a span ,.nav-item:hover a i
+{
+    color: #F5861F;
+}
+
+.navsidebar .nav-item a.active
+{
+    color: #F5861F !important;
+    background-color: transparent !important;
+}
+.active
+{
+    color: #F5861F !important;
+    background-color: transparent !important;
+}
+.div-white
+{
+    background-color:#ffffff;
+    margin-top:3em;
+    padding:3em;
+    width:fit-content;
+    margin-left:3em;
+    border-radius:10px;
+}
+
+.div-white h1,.div-white h3
+{
+    color:#F58720;
+}
+.button-tabs
+{
+    border: none;
+}
+
+.button-tabs button {
+    width: 33%;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 700;
+    background-color: #5A6AA6 !important;
+    border-top-right-radius: 13px !important;
+    border-top-left-radius: 13px !important;
+    border: none !important;
+}
+
+.button-tabs button:hover {
+    color: #F58720;
+}
+
+form .row .form-group label
+{
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 1em auto;
+}
+
+.table-issue tbody tr td
+{
+    color:#ffffff;
+}
+
+.table-issue thead tr th
+{
+    color:#F58720;
+    border: none;
+}
+
+.div-table
+{
+    width: 100%;
+   height: 300px; 
+   overflow-y: scroll;
+}
+
+.black-business
+{
+    color: black !important;
+    border-color: #ffffff !important;
+}
+
+.red-critical
+{
+    color: red !important;
+    border-color: #ffffff !important;
+}
+
+.orange-major
+{
+    color: orange !important;
+    border-color: #ffffff !important;
+}
+.yellow-minor
+{
+    color: yellow !important;
+    border-color: #ffffff !important;
+}
+
+button#dropdownMenuButton1 {
+    color: #21418C;
+}
+
+.btn-check:focus+.btn, .btn:focus {
+
+    box-shadow: none;
+}
+
+tbody, td, tfoot, th, thead, tr
+{
+    border-style:none;
+}
+
+.pending-status
+{
+    color: #cad720;
+}
+
+.finish-status
+{
+    color: #ED3937;
+}
+
+/* .dropdown-chars
+{
+    background-color: #ffffff;
+    border: none;
+} */
+
+.sub-menu-nav{
+    display: none;
+    margin-left: 2em;
+  }

@@ -1,0 +1,5 @@
+[07-Aug-2024 11:10:12 UTC] PHP Warning:  require(/home/technolc/eurofins.technolca.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/technolc/eurofins.technolca.com/public/index.php on line 13
+[07-Aug-2024 11:10:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/technolc/eurofins.technolca.com/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/technolc/eurofins.technolca.com/public/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/technolc/eurofins.technolca.com/public/index.php on line 13
